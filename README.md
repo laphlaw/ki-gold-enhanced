@@ -2,6 +2,8 @@
 
 Add **Killer Instinct 2** arcade movies to your **Killer Instinct Gold** ROM for Nintendo 64.
 
+**[Download v1.0](https://github.com/laphlaw/ki-gold-enhanced/releases/tag/v1.0)** · [Mac (Universal 2)](https://github.com/laphlaw/ki-gold-enhanced/releases/download/v1.0/ki-gold-enhanced-mac-universal2.zip) · [Windows x64](https://github.com/laphlaw/ki-gold-enhanced/releases/download/v1.0/ki-gold-enhanced-windows-x64.zip) · [Linux x64](https://github.com/laphlaw/ki-gold-enhanced/releases/download/v1.0/ki-gold-enhanced-linux-x64.tar.gz)
+
 - Watch 11 victory movies and 11 endings with arcade audio.
 - See animated portraits on the character select screen and 10 fighter profiles in attract mode.
 - Replay movies and choose alternate endings in **Movie Theater**.
